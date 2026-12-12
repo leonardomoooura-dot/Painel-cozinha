@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="/manifest.webmanifest">
-<meta name="theme-color" content="#b51f18">
+<meta name="theme-color" content="#0c0905">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
 <link rel="apple-touch-icon" href="/app-icon-192.png">
 <link rel="icon" type="image/png" href="/app-icon-192.png">
-<title>Painel da Cozinha — Casa do Crepe</title>
+<title>Painel da Cozinha — Conizza</title>
 
 <style>
 :root{
@@ -469,6 +472,59 @@ header .head>.head-tools{grid-column:1 / -1;grid-row:2;display:flex;align-items:
   .head>.notify-btn{grid-column:3;grid-row:1;align-self:center}
   header .head>.head-tools{grid-column:2;grid-row:1;justify-content:flex-end}
 }
+
+/* ===================== TEMA CONIZZA (preto e dourado) ===================== */
+:root{--red:#0c0905;--dark:#2b1a08;--yellow:#e9b949;--cream:#fbf4e2;--paper:#fffdf8;--text:#33251f;--muted:#6a584c;--line:#e3cd98;--shadow:0 4px 14px rgba(120,80,20,.14);
+  --gold:#e9b949;--gold-hi:#fbe39a;--serif:'Cinzel','Trajan Pro','Cormorant Garamond',Georgia,serif;--head:'Anton','Oswald','Arial Narrow',Impact,sans-serif}
+body{background:
+  radial-gradient(ellipse 120% 40% at 50% 0,rgba(233,185,73,.20),transparent 62%),
+  repeating-linear-gradient(45deg,rgba(160,106,18,.05) 0 1px,transparent 1px 24px),
+  repeating-linear-gradient(-45deg,rgba(160,106,18,.05) 0 1px,transparent 1px 24px),#fbf4e2}
+.top{height:6px;background:linear-gradient(90deg,#8a5c12,#f6d77d 30%,#e9b949 50%,#f6d77d 70%,#8a5c12)}
+header{background:
+  radial-gradient(circle at 10% 35%,rgba(246,215,125,.55) 0 1px,transparent 2px),
+  radial-gradient(circle at 90% 70%,rgba(246,215,125,.45) 0 1px,transparent 2px),
+  repeating-linear-gradient(45deg,rgba(233,185,73,.07) 0 1px,transparent 1px 20px),
+  repeating-linear-gradient(-45deg,rgba(233,185,73,.07) 0 1px,transparent 1px 20px),
+  radial-gradient(ellipse at 50% 0,rgba(233,185,73,.22),transparent 70%),#0c0905;
+  border-bottom:3px solid var(--gold);box-shadow:inset 0 0 0 4px #0c0905,inset 0 0 0 5px rgba(233,185,73,.5),0 6px 18px rgba(80,50,10,.35)}
+.title,.login-box h1{font-family:var(--serif);font-weight:900;letter-spacing:.07em;line-height:1.05;
+  background:linear-gradient(180deg,#fff3c4 0%,#f3cb66 38%,#b9801f 62%,#f6d77d 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 2px 0 rgba(0,0,0,.65)) drop-shadow(0 0 10px rgba(233,185,73,.35))}
+.title{font-size:30px}
+.sub{font-family:var(--head);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#f0d79a;opacity:1;margin-top:5px}
+.live{background:rgba(233,185,73,.14);border:1px solid rgba(233,185,73,.4);color:#f6e3a8}
+.logout{border:1px solid rgba(233,185,73,.55);background:rgba(233,185,73,.12);color:#f6d77d}
+.notify-btn{border-color:#fff0b8;background:linear-gradient(180deg,#fbe9a8,#e0b247 55%,#c8932a);color:#2a1a05;box-shadow:0 3px 0 #7a4f0e,0 5px 12px rgba(0,0,0,.35)}
+.notify-btn.is-active{background:linear-gradient(180deg,#e3f7e5,#9be0a4);border-color:#bbf7d0;color:#14532d;box-shadow:0 3px 0 #3f8a4a,0 5px 12px rgba(0,0,0,.3)}
+.count{font-family:var(--head);font-weight:400;font-size:20px;letter-spacing:.05em;text-transform:uppercase;color:#3a2408}
+.filters button,.actions button{border:1px solid #d9bd7a;background:#fffdf8}
+.filters button.active{background:linear-gradient(180deg,#1b140b,#0c0905);color:#f6d77d;border-color:#c79a3b;box-shadow:0 2px 0 #7a4f0e}
+.card{border:1px solid #e3cd98;box-shadow:0 4px 14px rgba(120,80,20,.14)}
+.card.new{border:2px solid var(--gold);box-shadow:0 0 0 3px rgba(233,185,73,.25),0 4px 14px rgba(120,80,20,.18)}
+.cardhead{background:linear-gradient(180deg,#fff8e4,#fffdf8);border-bottom:1px solid #e3cd98}
+.orderid{color:#2b1a08}
+.cat{color:#8a5c12}
+.total{border-top:1px solid #e3cd98;color:#2b1a08}
+.actions{background:#fff8e4;border-top:1px solid #e3cd98}
+.actions .primary,.login-box button{background:linear-gradient(180deg,#fbe9a8,#e0b247 55%,#c8932a);color:#2a1a05;border:1px solid #fff0b8;box-shadow:0 3px 0 #7a4f0e,0 5px 12px rgba(0,0,0,.2);text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.actions .primary:active,.login-box button:active{transform:translateY(1px);box-shadow:0 2px 0 #7a4f0e}
+.toast{background:#0c0905;color:#f6d77d;border:1px solid rgba(233,185,73,.6)}
+.empty{border:1px solid #e3cd98}
+
+/* login */
+.login-screen{background:
+  radial-gradient(circle at 12% 30%,rgba(246,215,125,.5) 0 1px,transparent 2px),
+  radial-gradient(circle at 85% 70%,rgba(246,215,125,.45) 0 1px,transparent 2px),
+  repeating-linear-gradient(45deg,rgba(233,185,73,.07) 0 1px,transparent 1px 22px),
+  repeating-linear-gradient(-45deg,rgba(233,185,73,.07) 0 1px,transparent 1px 22px),
+  radial-gradient(ellipse at 50% 0,rgba(233,185,73,.25),transparent 65%),#0c0905}
+.login-box{border:1px solid #c79a3b;border-top:4px solid var(--gold);box-shadow:0 0 0 4px #0c0905,0 0 0 5px rgba(233,185,73,.6),0 14px 40px rgba(0,0,0,.6);padding:0 24px 24px;overflow:hidden}
+.login-box{background:linear-gradient(#0c0905,#0c0905) 0 0/100% 96px no-repeat,var(--paper)}
+.login-box h1{margin:0 -24px 18px;height:96px;display:flex;align-items:center;justify-content:center;font-size:clamp(34px,11vw,48px);padding:0 10px}
+.login-box p{color:var(--muted)}
+.login-box input{border:1px solid #d9bd7a}
+.login-box input:focus{outline:2px solid var(--gold);outline-offset:1px}
 </style>
 </head>
 
@@ -476,7 +532,7 @@ header .head>.head-tools{grid-column:1 / -1;grid-row:2;display:flex;align-items:
 
 <div id="loginScreen" class="login-screen">
   <form class="login-box" id="loginForm">
-    <h1>Casa do Crepe</h1>
+    <h1>CONIZZA</h1>
     <p>Acesso restrito ao painel da cozinha.</p>
 
     <label for="email">E-mail</label>
@@ -499,7 +555,7 @@ header .head>.head-tools{grid-column:1 / -1;grid-row:2;display:flex;align-items:
     <div class="head">
 
       <div class="head-title">
-        <div class="title">Casa do Crepe</div>
+        <div class="title">CONIZZA</div>
         <div class="sub">Painel da cozinha</div>
       </div>
 
@@ -934,7 +990,7 @@ async function printOrder(id){
 
   content.push({
     type:'text',
-    text:'CASA DO CREPE',
+    text:'CONIZZA',
     align:'center',
     bold:true,
     size:'large'
